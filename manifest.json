@@ -1,0 +1,10 @@
+{
+  "id": "qwenpaw-obsidian",
+  "name": "QwenPaw Assistant",
+  "version": "1.0.0",
+  "minAppVersion": "0.15.0",
+  "description": "在 Obsidian 中直接调用 QwenPaw Agent - 聊天、创建笔记、搜索、整理知识库",
+  "author": "QwenPaw",
+  "authorUrl": "https://qwenpaw.agentscope.io",
+  "isDesktopOnly": true
+}
